@@ -20,7 +20,7 @@ export function Footer() {
           </a>
           <a
             href={PROFILE.resumeUrl}
-            download="Jeel_Patel_DotNet_Full_Stack_Resume.pdf"
+            download={PROFILE.resumeFileName}
             className="hover:text-zinc-900"
           >
             Resume

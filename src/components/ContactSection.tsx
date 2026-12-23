@@ -48,7 +48,7 @@ export function ContactSection({ onCopyEmail, emailCopied }: ContactSectionProps
 
             <a
               href={PROFILE.resumeUrl}
-              download="Jeel_Patel_DotNet_Full_Stack_Resume.pdf"
+              download={PROFILE.resumeFileName}
               className="inline-flex items-center justify-center gap-2 rounded-2xl bg-zinc-900 px-5 py-3 text-xs font-semibold text-white transition-colors hover:bg-zinc-700"
             >
               <Download className="h-4 w-4" />

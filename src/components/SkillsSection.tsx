@@ -1,13 +1,24 @@
-import { Code2, Cpu, Database, Layout, ShieldCheck, Wrench } from 'lucide-react';
+import {
+  CheckCircle2,
+  Code2,
+  Cpu,
+  Database,
+  Layout,
+  ShieldCheck,
+  Users,
+  Wrench,
+} from 'lucide-react';
 import { SKILL_GROUPS } from '../data/resumeData';
 
 const GROUP_ICONS: Record<string, typeof Code2> = {
-  'server-side': Cpu,
-  'user-interface': Layout,
-  'data-management': Database,
-  'core-knowledge': ShieldCheck,
-  'development-tools': Wrench,
-  'personal-strengths': Code2,
+  languages: Code2,
+  frontend: Layout,
+  backend: Cpu,
+  databases: Database,
+  'architecture-security': ShieldCheck,
+  'testing-quality': CheckCircle2,
+  'tools-ai': Wrench,
+  'soft-skills': Users,
 };
 
 export function SkillsSection() {
@@ -24,11 +35,11 @@ export function SkillsSection() {
             </h2>
           </div>
           <p className="text-xs text-zinc-500">
-            End-to-end delivery from SQL Server &amp; .NET APIs to React.js UI
+            End-to-end delivery across React.js, TypeScript, Node.js, ASP.NET Core &amp; SQL
           </p>
         </div>
 
-        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-6 grid gap-4 sm:grid-cols-2">
           {SKILL_GROUPS.map((group) => {
             const Icon = GROUP_ICONS[group.id] ?? Code2;
             return (

@@ -51,7 +51,7 @@ export function Navbar() {
             <span className="block font-display text-sm font-bold text-zinc-900">
               {PROFILE.name}
             </span>
-            <span className="block font-mono text-[10px] text-zinc-500">.NET Full Stack</span>
+            <span className="block font-mono text-[10px] text-zinc-500">{PROFILE.role}</span>
           </div>
         </a>
 
@@ -78,7 +78,7 @@ export function Navbar() {
         <div className="flex items-center gap-2">
           <a
             href={PROFILE.resumeUrl}
-            download="Jeel_Patel_DotNet_Full_Stack_Resume.pdf"
+            download={PROFILE.resumeFileName}
             className="hidden items-center gap-1.5 rounded-xl bg-zinc-900 px-3.5 py-2 text-xs font-semibold text-white transition-colors hover:bg-zinc-700 sm:inline-flex"
           >
             <Download className="h-3.5 w-3.5" />
@@ -111,7 +111,7 @@ export function Navbar() {
             ))}
             <a
               href={PROFILE.resumeUrl}
-              download="Jeel_Patel_DotNet_Full_Stack_Resume.pdf"
+              download={PROFILE.resumeFileName}
               className="mt-1 inline-flex items-center justify-center gap-2 rounded-xl bg-zinc-900 px-4 py-2.5 text-sm font-semibold text-white"
             >
               <Download className="h-4 w-4" />

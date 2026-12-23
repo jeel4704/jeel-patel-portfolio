@@ -16,7 +16,15 @@ interface HeroProps {
   emailCopied: boolean;
 }
 
-const CORE_STACK = ['C#', '.NET 6/8', 'ASP.NET Core', 'EF Core', 'SQL Server', 'React.js', 'JWT'];
+const CORE_STACK = [
+  'JavaScript (ES6+)',
+  'TypeScript',
+  'React.js',
+  'Node.js',
+  'ASP.NET Core',
+  'SQL Server',
+  'MongoDB',
+];
 
 export function Hero({ onCopyEmail, emailCopied }: HeroProps) {
   const [istTime, setIstTime] = useState<string>('');
@@ -50,7 +58,7 @@ export function Hero({ onCopyEmail, emailCopied }: HeroProps) {
             <div>
               <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-700">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                Open to .NET Full Stack Opportunities
+                Open to Full Stack Opportunities
               </div>
 
               <h1 className="mt-5 font-display text-3xl font-extrabold tracking-tight text-zinc-900 sm:text-5xl sm:leading-[1.08]">
@@ -68,7 +76,7 @@ export function Hero({ onCopyEmail, emailCopied }: HeroProps) {
             <div className="mt-7 flex flex-wrap items-center gap-2.5">
               <a
                 href={PROFILE.resumeUrl}
-                download="Jeel_Patel_DotNet_Full_Stack_Resume.pdf"
+                download={PROFILE.resumeFileName}
                 className="inline-flex items-center gap-2 rounded-xl bg-zinc-900 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-zinc-700"
               >
                 <Download className="h-4 w-4" />
@@ -145,7 +153,7 @@ export function Hero({ onCopyEmail, emailCopied }: HeroProps) {
             </div>
             <div className="mt-4">
               <div className="font-display text-lg font-bold text-zinc-900">
-                .NET Full Stack Developer
+                {PROFILE.role}
               </div>
               <div className="text-xs text-zinc-600">Qubics Infotech · Jun 2025 – Present</div>
             </div>
